@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="rve-ring" x1="18" y1="18" x2="94" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="rve-edge" x1="28" y1="30" x2="78" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Magnifying glass handle (subtle dark-and-light visible stroke) -->
+  <line x1="83" y1="83" x2="108" y2="108" stroke="#6366F1" stroke-width="11" stroke-linecap="round" />
+  <line x1="85" y1="85" x2="106" y2="106" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Outer lens ring -->
+  <circle cx="56" cy="56" r="37" fill="#0F172A" fill-opacity="0.14" stroke="url(#rve-ring)" stroke-width="8" />
+
+  <!-- Network graph edges inside lens -->
+  <line x1="39" y1="44" x2="71" y2="39" stroke="url(#rve-edge)" stroke-width="4" stroke-linecap="round" />
+  <line x1="39" y1="44" x2="54" y2="72" stroke="url(#rve-edge)" stroke-width="4" stroke-linecap="round" />
+  <line x1="71" y1="39" x2="72" y2="67" stroke="url(#rve-edge)" stroke-width="4" stroke-linecap="round" />
+  <line x1="54" y1="72" x2="72" y2="67" stroke="url(#rve-edge)" stroke-width="4" stroke-linecap="round" />
+  <line x1="39" y1="44" x2="72" y2="67" stroke="#0EA5E9" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round" />
+
+  <!-- Network graph nodes -->
+  <circle cx="39" cy="44" r="7.5" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2.2" />
+  <circle cx="71" cy="39" r="7.5" fill="#6366F1" stroke="#FFFFFF" stroke-width="2.2" />
+  <circle cx="54" cy="72" r="7.5" fill="#14B8A6" stroke="#FFFFFF" stroke-width="2.2" />
+  <circle cx="72" cy="67" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.2" />
+</svg>
