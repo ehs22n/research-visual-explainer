@@ -1,7 +1,7 @@
 {
   "name": "research-visual-explainer",
   "displayName": "Research & Visual Explainer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Always researches topics and project codebases thoroughly before answering—never rushing—and explains complex concepts, architectures, and relationships visually using interactive HTML/CSS/SVG UIs or graphical Markdown (Mermaid).",
   "logo": "assets/logo.svg",
   "author": {
